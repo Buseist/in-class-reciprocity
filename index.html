@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Give &amp; Grow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Growing flower"></canvas>
+<header>
+  <h1>Give &amp; Grow</h1>
+  <p>Every gesture expects a response. Care for the plant and it gives back.</p>
+</header>
+<section class="stats" aria-live="polite">
+  <div><span>Growth</span><i><b id="gBar"></b></i></div>
+  <div><span>Bond</span><i><b id="bBar"></b></i></div>
+  <div><span>Gifts</span><strong id="gifts">0</strong></div>
+</section>
+<div id="bubble" role="status">Press W to water the plant, or use the buttons below.</div>
+<nav class="actions">
+  <button data-a="water"><kbd>W</kbd> Give water</button>
+  <button data-a="light"><kbd>A</kbd> Show attention</button>
+  <button data-a="feed"><kbd>S</kbd> Give fertilizer</button>
+  <button data-a="take" class="take"><kbd>D</kbd> Pick flower</button>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
