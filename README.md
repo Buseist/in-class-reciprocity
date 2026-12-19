@@ -4,11 +4,6 @@ Give & Grow is an interactive experience based on the concept of reciprocity. Th
 
 The project explores the relationship between human interaction and nature, showing how different gestures can create a connection between the user and the environment.
 
-## Premise
-**Reciprocity – Give the forest a new way to answer.**
-
-The main design idea is that every interaction is a gesture of care, and every gesture creates a response. Users can water the plant, show attention, give fertilizer, or pick a flower.
-
 ## What I Created
 I developed an interactive plant experience with four different user actions:
 
